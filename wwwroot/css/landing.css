@@ -246,3 +246,61 @@ h1,h2,h3,h4,h5{
     color:#6B7280;
 
 }
+
+.section-tag{
+
+    color:#2563EB;
+
+    font-weight:600;
+
+}
+
+.section-title{
+
+    font-size:44px;
+
+    font-weight:700;
+
+}
+
+.section-text{
+
+    color:#6B7280;
+
+    max-width:650px;
+
+    margin:auto;
+
+}
+
+.service-card{
+
+    background:white;
+
+    padding:40px;
+
+    border-radius:20px;
+
+    transition:.35s;
+
+    border:1px solid #E5E7EB;
+
+    height:100%;
+
+}
+
+.service-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 25px 60px rgba(0,0,0,.08);
+
+}
+
+.service-icon{
+
+    font-size:42px;
+
+    margin-bottom:25px;
+
+}
